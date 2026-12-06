@@ -1,0 +1,18 @@
+name: StaffPunish
+version: 1.0.0
+main: com.staffpunish.PunishPlugin
+api-version: '1.21'
+description: Staff punishment GUI (warn and mute)
+commands:
+  punish:
+    description: Open the punish menu for a player
+    usage: /punish <player>
+    permission: staffpunish.use
+  unmute:
+    description: Remove a mute from a player
+    usage: /unmute <player>
+    permission: staffpunish.use
+permissions:
+  staffpunish.use:
+    description: Use staff punish commands
+    default: op

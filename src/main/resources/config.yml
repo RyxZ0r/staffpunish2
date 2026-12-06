@@ -1,0 +1,22 @@
+# Max 7 reasons per list, max 7 durations.
+# Duration format: number + m (minutes), h (hours) or d (days)
+warn-reasons:
+  - Spamming
+  - Hacking
+  - Adult Content
+  - Toxicity
+  - Advertising
+
+mute-reasons:
+  - Spamming
+  - Toxicity
+  - Advertising
+  - Adult Content
+
+mute-durations:
+  - 5m
+  - 10m
+  - 30m
+  - 3h
+  - 5h
+  - 10h
